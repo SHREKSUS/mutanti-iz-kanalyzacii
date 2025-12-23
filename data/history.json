@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "date": "14-19 October 2017",
+    "title": "WorldSkills Abu Dhabi 2017",
+    "logo": "assets/images/logo1.png",
+    "description": "The 44th WorldSkills Competition took place at the Abu Dhabi National Exhibition Centre in the United Arab Emirates in October 2017.",
+    "isActive": false
+  },
+  {
+    "id": 2,
+    "date": "22-27 August 2019",
+    "title": "WorldSkills Kazan 2019",
+    "logo": "assets/images/logo1.png",
+    "description": "Competition was held at the Kazan Expo International Exhibition Centre in Russia in August 2019.",
+    "isActive": false
+  },
+  {
+    "id": 3,
+    "date": "2022",
+    "title": "WorldSkills Shanghai 2022",
+    "logo": "assets/images/logo1.png",
+    "description": "The cancellation of WorldSkills Shanghai 2022 was announced on 5 May 2022. The global pandemic and travel time and the pandemic complicated international control measures made hosting the event not possible in 2022.",
+    "isActive": false
+  },
+  {
+    "id": 4,
+    "date": "2024",
+    "title": "WorldSkills Lyon 2024",
+    "logo": "/images/logo1.png",
+    "description": "The 47th WorldSkills Competition is scheduled to take place in Lyon, France, bringing together the best young skilled professionals from around the world.",
+    "isActive": true
+  }
+]

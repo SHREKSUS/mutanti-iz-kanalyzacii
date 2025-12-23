@@ -1,0 +1,62 @@
+{
+  "id": 1,
+  "flag": "assets/images/korea_flag.png",
+  "name": "Korea",
+  "gold": [
+    {
+      "avatar": "assets/images/avatar1.png",
+      "name": "Kim Min-jun",
+      "skill": "Web Technologies"
+    },
+    {
+      "avatar": "assets/images/avatar2.png",
+      "name": "Park So-young",
+      "skill": "Mobile Robotics"
+    },
+    {
+      "avatar": "assets/images/avatar3.png",
+      "name": "Lee Ji-hoon",
+      "skill": "Cloud Computing"
+    },
+    {
+      "avatar": "assets/images/avatar4.png",
+      "name": "Choi Hye-jin",
+      "skill": "Graphic Design Technology"
+    },
+    {
+      "avatar": "assets/images/avatar5.png",
+      "name": "Jung Min-kyu",
+      "skill": "Information Network Cabling"
+    }
+  ],
+  "silver": [
+    {
+      "avatar": "assets/images/avatar6.png",
+      "name": "Yoon Seo-hyun",
+      "skill": "IT Software Solutions for Business"
+    },
+    {
+      "avatar": "assets/images/avatar7.png",
+      "name": "Kang Do-hyun",
+      "skill": "Cybersecurity"
+    },
+    {
+      "avatar": "assets/images/avatar8.png",
+      "name": "Shin Ye-eun",
+      "skill": "3D Digital Game Art"
+    }
+  ],
+  "bronze": [
+    {
+      "avatar": "assets/images/avatar9.png",
+      "name": "Han Woo-jin",
+      "skill": "Mobile Applications Development"
+    },
+    {
+      "avatar": "assets/images/avatar10.png",
+      "name": "Oh Min-seo",
+      "skill": "IT Network Systems Administration"
+    }
+  ]
+}
+
